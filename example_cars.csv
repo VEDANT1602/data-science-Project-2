@@ -1,0 +1,7 @@
+Make,Origin,Weight,Cylinders,MPG_City
+Example A,Asia,2800,4,29
+Example B,Europe,3400,6,22
+Example A,USA,4100,8,16
+Example C,Asia,4000,,23
+Example B,Europe,3700,4,26
+Example D,USA,3100,6,24

@@ -1,8 +1,7 @@
-# Exploring a car table with pandas
+# Filtering a car table with pandas
 
-The most useful cell in this 2021 exercise is the empty table. The first attempt asks for rows where the same `Origin` value equals both Asia and Europe. The next cell uses `isin(['Asia', 'Europe'])` and returns the intended records. The saved outputs show the difference. [Open the notebook](DS-2_Cars_dataset.ipynb).
+The original car table has 428 rows. Filtering for European **or** Asian origin returns 281 of them. Asking whether a single origin equals both strings returns zero. The [notebook](DS-2_Cars_dataset.ipynb) keeps both filters so their outputs can be compared.
 
-Other cells count makes, fill missing cylinder counts with the column mean, filter the table on weight, and add three to the city-MPG column. That last change modifies the working data frame and has no interpretation as an observed improvement in fuel economy.
+Run the cells from the repository directory with pandas installed. The default input is [six fictional cars](example_cars.csv) covering all three regions, a missing cylinder count and the weight cutoff. Four of the six satisfy the origin filter. To repeat the larger run, set `CARS_CSV` to your own copy of the source table. The required columns are `Make`, `Origin`, `Weight`, `Cylinders` and `MPG_City`.
 
-The original CSV is external to the repository. To repeat the exercise, point the first `pd.read_csv` call to a compatible file with the columns `Cylinders`, `Make`, `Origin`, `Weight` and `MPG_City`. Run once from a fresh kernel so the MPG adjustment is applied once.
-
+The final cell adds a scenario column with three more city MPG and keeps the recorded value alongside it. The [2021 notebook with its saved outputs](https://github.com/VEDANT1602/data-science-Project-2/blob/866019b76/DS-2_Cars_dataset.ipynb) preserves the earlier exercise.
